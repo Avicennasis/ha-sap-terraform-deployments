@@ -9,7 +9,7 @@ Besides the default SAP HANA and HA cluster environment, the project can be tune
 
 The deployment will create 4 new virtual machines to host the NetWeaver environment and a new shared disk used by the ASCS and ERS instances.
 
-Besides the standard installation, an additional HA cluster might be added in top of the ASCS and ERS communication to assure high availability between these two components using the *sap_suse_cluster_connector* (HA is enabled by default).
+Besides the standard installation, an additional HA cluster might be added on top of the ASCS and ERS communication to assure high availability between these two components using the *sap_suse_cluster_connector* (HA is enabled by default).
 
 More details in the official Suse documentation:
 
@@ -29,7 +29,7 @@ In order to deploy a SAP NetWeaver environment with SAP HANA some changes must b
 
 - Set the `netweaver_ha_enabled` option to create a ASCS, ERS, PAS and AAS environment. Setting this value to false will only create a ASCS and PAS without any HA functionality
 
-- In order to deploy a correct NetWeaver environment a NFS share is needed (SAP stores some shared files there). The NFS share must have the folders `sapmnt` and `usrsapsys` in the exposed folder. It's a good practice to store this folder with the NetWeaver SID name (for example `/sapdata/HA1/sapmnt` and `/sapdata/HA1/usrsapsys`). **This subfolders content is removed by default during the deployment**. This NFS share can be created using the provided `drbd` module deployment that fully automate this (`drbd` deployment is required for **azure and gcp**, **aws** uses the EFS storage by default).
+- In order to deploy a correct NetWeaver environment a NFS share is needed (SAP stores some shared files there). The NFS share must have the folders `sapmnt` and `usrsapsys` in the exposed folder. It's a good practice to store this folder with the NetWeaver SID name (for example `/sapdata/HA1/sapmnt` and `/sapdata/HA1/usrsapsys`). **These subfolders content is removed by default during the deployment**. This NFS share can be created using the provided `drbd` module deployment that fully automate this (`drbd` deployment is required for **azure and gcp**, **aws** uses the EFS storage by default).
 
 - **For libvirt**: Add the `netweaver_inst_media` variable to the `terraform.tfvars` with the address to the NFS share containing the NetWeaver installation software (`swpm`) folder, `sapexe` folder, `NetWeaver Export` folder and `HANA HDB Client` folders (`NetWeaver Export` and `HANA HDB Client` are required if the Database, PAS and AAS instances need to be installed). The `netweaver.sls` pillar file must also be updated with all this information. `NetWeaver Export` and `HANA HDB Client` folders must be provided in `additional_dvds` list.
 
@@ -40,7 +40,7 @@ In order to deploy a SAP NetWeaver environment with SAP HANA some changes must b
 
 - **For gcp**: Add the gcp storage bucket variable to the `terraform.tfvars` with the , `sapexe` folder, `NetWeaver Export` folder and `HANA HDB Client` folders (`NetWeaver Export` and `HANA HDB Client` are required if the Database, PAS and AAS instances need to be installed). The `netweaver.sls` pillar file must also be updated with all this information. `NetWeaver Export` and `HANA HDB Client` folders must be provided in `additional_dvds` list.
 
-- Add new additional IP addresses to the variable `nw_ips` and `nw_virtual_ips` in the `terraform.tfvars`. This variable is a list containing the IP addresses of the new virtual machines hosting the NetWeaver components, so if 4 virtual machines are used (default option) 4 addresses must be added there in the same range than the machines hosting the HANA database.
+- Add new additional IP addresses to the variable `nw_ips` and `nw_virtual_ips` in the `terraform.tfvars`. This variable is a list containing the IP addresses of the new virtual machines hosting the NetWeaver components, so if 4 virtual machines are used (default option) 4 addresses must be added there in the same range as the machines hosting the HANA database.
 
 - Add the `netweaver_nfs_share` variable to the `terraform.tfvars` with the address to the NFS share containing the `sapmnt` and `usrsapsys` folders. Following the current example this would be `nfs_address:/sapdata/HA1`.
 

@@ -21,7 +21,7 @@ To install the SAP HANA database, the HANA installation software must be availab
 
   Example: `51053381_part1.exe`, `51053381_part2.rar`, `51053381_part3.rar` and `51053381_part4.rar`
 
-2. HANA database in `.SAR` format. This archive format consist of only the HANA Database Server component. It contains a particular Patch level or revision of only the database component of HANA platform. To extract this option, the SAP `SAPCAR` utility is mandatory, which must be downloaded from the SAP download center.
+2. HANA database in `.SAR` format. This archive format consists of only the HANA Database Server component. It contains a particular Patch level or revision of only the database component of HANA platform. To extract this option, the SAP `SAPCAR` utility is mandatory, which must be downloaded from the SAP download center.
 
   Example: `IMDB_SERVER_2_00_037_05.SAR` and `SAPCAR_1311_80000935.EXE`
 
@@ -43,14 +43,14 @@ To install NetWeaver versions based on SWPM version 1, the next files are requir
 
   Example: `IMDB_CLIENT20_005_111-80002082.SAR`
 
-4. SAP exe folder or download basket. The download basket must be complemented with the next archives. All of this components must be uploaded in the same folder.
+4. SAP exe folder or download basket. The download basket must be complemented with the next archives. All of these components must be uploaded in the same folder.
   1. `SAPEXE.SAR`. Example: `SAPEXE_400-80000699.SAR`
   2. `SAPEXEDB.SAR`. Example: `SAPEXEDB_400-80000698.SAR`
   3. `igsexe.sar`. Example: `igsexe_1-80001746.sar`
   4. `igshelper.sar`. Example: `igshelper_4-10010245.sar`
   5. `SAPHOSTAGENT.SAR`. Example: `SAPHOSTAGENT24_24-20009394.SAR`
 
-Below would be an example on how to configure the `terraform.tfvas` file based on above SAP components (the paths are relative paths from the used storage name).
+Below would be an example on how to configure the `terraform.tfvars` file based on above SAP components (the paths are relative paths from the used storage name).
 
 ```
 netweaver_swpm_folder = "SWPM10SP28" # Already uncompressed SWPM.SAR archive
@@ -75,7 +75,7 @@ To install SAP S/4HANA 1809 and beyond based on SWPM version 2, the next files a
 
   Example: `SWPM20SP05_5-80003424.SAR`
 
-2. S/4HANA export files. Usually, it consist on a group of `.zip` files. They have to be uploaded as they are, without uncompressing them.
+2. S/4HANA export files. Usually, it consists of a group of `.zip` files. They have to be uploaded as they are, without uncompressing them.
 
   Example: `S4CORE104_INST_EXPORT_1.zip`, `S4CORE104_INST_EXPORT_2.zip`, etc
 
@@ -83,14 +83,14 @@ To install SAP S/4HANA 1809 and beyond based on SWPM version 2, the next files a
 
   Example: `IMDB_CLIENT20_005_111-80002082.SAR`
 
-4. SAP exe folder or download basket. The download basket must be complemented with the next archives. All of this components must be uploaded in the same folder.
+4. SAP exe folder or download basket. The download basket must be complemented with the next archives. All of these components must be uploaded in the same folder.
   1. `SAPEXE.SAR`. Example: `SAPEXE_400-80000699.SAR`
   2. `SAPEXEDB.SAR`. Example: `SAPEXEDB_400-80000698.SAR`
   3. `igsexe.sar`. Example: `igsexe_1-80001746.sar`
   4. `igshelper.sar`. Example: `igshelper_4-10010245.sar`
   5. `SAPHOSTAGENT.SAR`. Example: `SAPHOSTAGENT24_24-20009394.SAR`
 
-This would be an example on how to configure the `terraform.tfvas` file for this option (the paths are relative paths from the used storage name).
+This would be an example on how to configure the `terraform.tfvars` file for this option (the paths are relative paths from the used storage name).
 
 ```
 netweaver_swpm_folder = "SWPM20SP05" # Already uncompressed SWPM.SAR archive

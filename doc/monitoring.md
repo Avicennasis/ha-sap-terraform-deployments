@@ -11,7 +11,7 @@ The monitoring feature will install and configure all the tools required to moni
 ### Usage
 
 The monitoring stack is disabled by default.  
-In order to enable it, you will need to set the set `monitoring_enabled` Terraform variable to `true`.
+In order to enable it, you will need to set the `monitoring_enabled` Terraform variable to `true`.
 
 This configuration will create an additional VM with the chosen provider and install all the required packages in the monitored nodes.
 
@@ -70,7 +70,7 @@ We leverage this to implement a cluster selector switch at the top of the Multi-
 
 ### DRBD and NetWeaver monitoring
 
-If DRBD or NetWeaver clusters are enabled setting the values `drbd_enabled` or `netweaver_enabled` to `true`, new clusters entries will be added to the dashboard automatically with the data of these 2 deployments (as far as `monitoring_enabled` is set to `true`).
+If DRBD or NetWeaver clusters are enabled setting the values `drbd_enabled` or `netweaver_enabled` to `true`, new cluster entries will be added to the dashboard automatically with the data of these 2 deployments (as far as `monitoring_enabled` is set to `true`).
 
 
 ### DRBD split-brain detection

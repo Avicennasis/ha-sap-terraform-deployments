@@ -18,7 +18,7 @@ The proposed workflow is the following:
 
   - Workspaces created by any user must be prefixed with `$USER-` and end with a simple but descriptive name for the deployment (e.g., `$USER-testing-ha`) or the GIT branch (e.g., `$USER-add-ha`).  In the case of OpenQA workers, it could be `openqa-$TEST_NUMBER`.
 
-  - Where possible, the tags and labels of the resources created must be prefixed by the workspace, accessible with `${terraform.workspace}` to make it easier to remove resources from the web console when `terraform destroy` can not. Other resources may need to be renamed to conform to this nomenclature to avoid namespace clashes.
+  - Where possible, the tags and labels of the resources created must be prefixed by the workspace, accessible with `${terraform.workspace}` to make it easier to remove resources from the web console when `terraform destroy` cannot. Other resources may need to be renamed to conform to this nomenclature to avoid namespace clashes.
 
 ## TL;DR
 

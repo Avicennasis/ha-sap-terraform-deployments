@@ -5,7 +5,7 @@ Feel free to open an issue with these logs, and/or analyze them accordingly.
 
 # Debugging
 
-The variable `provisioning_log_level` variable can be used to change the logging verbosity/level (being `error` by default). Change to `info` or `debug` to get more hints about what's going on.
+The `provisioning_log_level` variable can be used to change the logging verbosity/level (being `error` by default). Change to `info` or `debug` to get more hints about what's going on.
 Find here the log level options for salt: https://docs.saltstack.com/en/latest/ref/configuration/logging/index.html
 
 

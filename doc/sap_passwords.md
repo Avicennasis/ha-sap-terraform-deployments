@@ -2,7 +2,7 @@
 
   Every SAP product comes with its own set of password rules. Terraform will check the passwords `hana_master_password`
   and `netweaver_master_password` configured in `terraform.tfvars` for default rules. If another ruleset is favored,
-  it is advisable to use passwords following the default rules, then deploying the system and change to the new ruleset
+  it is advisable to use passwords following the default rules, deploy the system and then change to the new ruleset
   from  inside the system afterwards.
 
   The password rule checks can be found in `generic_modules/common_variables/*.tf`.

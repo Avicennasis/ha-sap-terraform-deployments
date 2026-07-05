@@ -40,7 +40,7 @@ Paste here the used `terraform.tfvars` file content. If the file has any secret,
 **Logs**
 Upload the deployment logs to make the root cause finding easier. **The logs might have sensitive secrets exposed. Remove them before uploading anything here. Otherwise, contact @arbulu89 to send the logs privately**.
 
-These is the list of the required logs (each of the deployed machines will have all of them):
+This is the list of the required logs (each of the deployed machines will have all of them):
 - /var/log/salt-os-setup.log
 - /var/log/salt-predeployment.log
 - /var/log/salt-deployment.log

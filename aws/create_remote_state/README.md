@@ -3,11 +3,11 @@
 
 ### Store State Remotely in S3
 
-If you are working on a team, then its best to store the Terraform state file remotely so that many people can access it. In order to setup terraform to store state remotely you need two things: a S3 bucket to store the state file in and a Terraform S3 backend resource.
+If you are working on a team, then it's best to store the Terraform state file remotely so that many people can access it. In order to setup terraform to store state remotely you need two things: a S3 bucket to store the state file in and a Terraform S3 backend resource.
 
 ### What is locking and why do we need it?
 
-If the state file is stored remotely so that many people can access it, then you risk multiple people attempting to make changes to the same file at the exact same time. So we need to provide a mechanism that will “lock” the state if its currently in-use by another user. We can accomplish this by creating a dynamoDB table for terraform to use.
+If the state file is stored remotely so that many people can access it, then you risk multiple people attempting to make changes to the same file at the exact same time. So we need to provide a mechanism that will “lock” the state if it's currently in-use by another user. We can accomplish this by creating a dynamoDB table for terraform to use.
 
 ### Show me the code
 
@@ -29,7 +29,7 @@ It should output a XML with this content:
 2. Optionally edit the `dynamodb_name` variable in the [vars.tf](vars.tf) file.
 3. Run `terraform init`
 4. Run `terraform plan` to check whether the following command will succeed:
-5. Rename the [remote-state.sample](../remote-state.sample) file to remote-state.tf inside your project.  Make sure that the values for the `bucket`, `dynamodb_table` and `region` are the same as the used in the [vars.tf](vars.tf) file.
+5. Rename the [remote-state.sample](../remote-state.sample) file to remote-state.tf inside your project.  Make sure that the values for the `bucket`, `dynamodb_table` and `region` are the same as those used in the [vars.tf](vars.tf) file.
 6. In your project directory, run the command `terraform init` to reset the state file.
 7. Run `terraform plan` to check whether the following command will succeed:
 8. Run `terraform apply`

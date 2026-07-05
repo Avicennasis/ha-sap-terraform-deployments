@@ -32,7 +32,7 @@ Use a shared disk attached to all clustered nodes. **This option is only availab
 
 ## Cloud native fencing
 
-The cloud native fencing mechanism is based in capabilities of the cloud providers to halt the virtual machines using their own APIs. This means that there is not any need to have additional machines or resources, making them simpler and less expensive. **This option is only available for AWS and GCP by now.**
+The cloud native fencing mechanism is based on capabilities of the cloud providers to halt the virtual machines using their own APIs. This means that there is not any need to have additional machines or resources, making them simpler and less expensive. **This option is only available for AWS and GCP for now.**
 
 To use this option:
 - Set `*_cluster_fencing_mechanism` to `native` to the clusters that have to use this mechanism.

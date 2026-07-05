@@ -1,7 +1,7 @@
 # Pillar examples
 
 This folder stores pillar examples to use in the Salt provisioning.
-To run an initial deployment without specific customization the usage of the pillar files stored in the `automatic` folder is recommended, as this files are customized with parameters coming from terraform execution. The pillar files stored there are able to deploy a basic functional set of clusters in all of the available cloud providers.
+To run an initial deployment without specific customization the usage of the pillar files stored in the `automatic` folder is recommended, as these files are customized with parameters coming from terraform execution. The pillar files stored there are able to deploy a basic functional set of clusters in all of the available cloud providers.
 
 The usage of the pillar files is really simple. Basically, copy the content of the examples directories in the next locations.
 - `pillar/hana` for HANA configuration.
